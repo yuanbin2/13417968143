@@ -54,7 +54,7 @@
 </picture>
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/yuanbin2/yuanbin2/profile-3d-output/profile-gitblock.svg" width="100%" alt="3D Contribution Graph" />
 </div>
 
 ---

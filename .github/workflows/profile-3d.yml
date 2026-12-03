@@ -5,7 +5,7 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
-# 防止同 workflow 重叠运行导致推送竞态
+# 防止同 workflow 重叠运行
 concurrency:
   group: profile-3d-contrib
   cancel-in-progress: true
@@ -22,13 +22,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
-        run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "generated"; then
-            # 远端可能有新提交，先 rebase 再推送，避免 fetch first 拒绝
-            git pull --rebase origin main
-            git push
-          fi
+      # 生成结果推送到独立分支（强制覆盖，避免与 main 竞态）
+      - name: Push generated SVGs to profile-3d-output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: profile-3d-output
+          build_dir: profile-3d-contrib
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
