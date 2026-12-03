@@ -1,31 +1,72 @@
-## Hi there <img src="https://cdn.jsdelivr.net/gh/dmego/images/img/Hi.gif" height="32" />
- 
-### I'm WeiXiaobin from China 🇨🇳 
-## 🎉 Welcome to my GitHub profile! 🚀
-<!--
-**yuanbin2/yuanbin2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=WeiXiaobin&desc=AI%20Full-Stack%20Engineer%20%C2%B7%20Agent%20Developer&descSize=18&section=header&textBg=false&animation=fadeIn&fontSize=60&fontColor=E8C57A&stroke=E8C57A&strokeWidth=1&descAlignY=68&bgColor=174B46" width="100%" />
+</div>
 
 <div align="center">
-    <img height="165px" src="https://github-readme-stats.vercel.app/api?username=yuanbin2&theme=rose&hide=issues,contribs&show_icons=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanbin2&layout=compact" />
+  <a href="https://github.com/yuanbin2">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E8C57A&center=true&vCenter=true&width=620&lines=%E7%94%A8%E4%BB%A3%E7%A0%81%E8%A7%A3%E5%86%B3%E7%9C%9F%E5%AE%9E%E9%97%AE%E9%A2%98+%C2%B7+Build+things+that+work;AI+%E5%85%A8%E6%A0%88%E5%B7%A5%E7%A8%8B%E5%B8%88+%C2%B7+Agent+%E5%BC%80%E5%8F%91%E6%96%B9%E5%90%91;Python+%C2%B7+FastAPI+%C2%B7+Vue+3+%C2%B7+LangGraph+%C2%B7+RAG" alt="Typing SVG" />
+  </a>
 </div>
+
+## 🧭 关于我
+
+- 🔭 **AI 全栈 / Agent 开发**：LangGraph 多智能体编排、RAG 混合检索（BM25 + 向量 + RRF）、MCP 工具集成、HITL 审批流
+- 🌱 专注把 LLM 能力落地成**可验收的工程系统**：证据链、拒答策略、只读 SQL 校验、评测驱动
+- 📊 前期研究背景：散射成像方向硕士，2 篇 SCI Q2 一作，全国 C++ 竞赛一等奖
+- 💬 求职方向：AI 全栈 / Python 后端（成都 · 深圳 · 上海 · 杭州）
+- ⚡ 信条：证据先行，先文档后代码，交付即可用
+
+## 🛠️ 技术栈
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-174B46?style=for-the-badge&logo=python&logoColor=E8C57A)
+![FastAPI](https://img.shields.io/badge/FastAPI-174B46?style=for-the-badge&logo=fastapi&logoColor=E8C57A)
+![Django](https://img.shields.io/badge/Django-174B46?style=for-the-badge&logo=django&logoColor=E8C57A)
+![Vue3](https://img.shields.io/badge/Vue_3-174B46?style=for-the-badge&logo=vuedotjs&logoColor=E8C57A)
+![TypeScript](https://img.shields.io/badge/TypeScript-174B46?style=for-the-badge&logo=typescript&logoColor=E8C57A)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-174B46?style=for-the-badge&logo=postgresql&logoColor=E8C57A)
+![pgvector](https://img.shields.io/badge/pgvector-174B46?style=for-the-badge&logo=postgresql&logoColor=E8C57A)
+![LangChain](https://img.shields.io/badge/LangGraph-174B46?style=for-the-badge&logo=langchain&logoColor=E8C57A)
+![Docker](https://img.shields.io/badge/Docker-174B46?style=for-the-badge&logo=docker&logoColor=E8C57A)
+![Linux](https://img.shields.io/badge/Linux-174B46?style=for-the-badge&logo=linux&logoColor=E8C57A)
+
+</div>
+
+## 📊 GitHub 数据
+
+<div align="center">
+  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=yuanbin2&show_icons=true&hide_border=true&bg_color=174B46&title_color=E8C57A&icon_color=E8C57A&text_color=F0EBE1&border_color=2E6B5F" />
+  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanbin2&layout=compact&hide_border=true&bg_color=174B46&title_color=E8C57A&text_color=F0EBE1&border_color=2E6B5F&langs_count=8" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=yuanbin2&hide_border=true&background=174B46&stroke=2E6B5F&ring=E8C57A&fire=D4A24E&currStreakNum=F0EBE1&currStreakLabel=E8C57A&sideNums=F0EBE1&sideLabels=C9C2B4&dates=A8B5AE" alt="GitHub Streak" />
+</div>
+
+## 🐍 贡献热力图
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuanbin2/yuanbin2/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuanbin2/yuanbin2/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yuanbin2/yuanbin2/output/github-contribution-grid-snake.svg">
 </picture>
+
 <div align="center">
-    <img src="./profile-3d-contrib/profile-gitblock.svg" />
+  <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=yuanbin2&color=174B46&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  &nbsp;
+  <a href="mailto:13417968143@163.com">
+    <img src="https://img.shields.io/badge/Email-174B46?style=flat-square&logo=gmail&logoColor=E8C57A" alt="Email" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=174B46" width="100%" />
 </div>
