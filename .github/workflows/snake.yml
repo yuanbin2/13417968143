@@ -12,8 +12,11 @@ on:
   push:
     branches:
     - main
-  
-  
+
+# 防止重叠运行抢 output 分支
+concurrency:
+  group: snake
+  cancel-in-progress: true
 
 jobs:
   generate:
