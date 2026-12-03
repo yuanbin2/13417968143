@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  # 每次 push 到 main 自动重新生成 3D 贡献图
+  push:
+    branches:
+      - main
 
 # 防止同 workflow 重叠运行
 concurrency:
